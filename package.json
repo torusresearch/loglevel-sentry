@@ -38,7 +38,7 @@
     "@toruslabs/config": "^5.0.0",
     "@toruslabs/oxlint-config-typescript": "^1.1.0",
     "@toruslabs/torus-scripts": "^9.0.1",
-    "@vitest/browser-playwright": "5.1.0",
+    "@vitest/browser-playwright": "5.1.2",
     "@vitest/coverage-istanbul": "5.1.0",
     "playwright": "^1.58.1",
     "typescript": "^7.0.2",
